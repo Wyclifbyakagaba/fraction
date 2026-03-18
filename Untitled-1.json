@@ -1,0 +1,9 @@
+[
+    {
+        "type": "command",
+        "details": {
+            "key": "git.init"
+        }
+    }
+]
+
